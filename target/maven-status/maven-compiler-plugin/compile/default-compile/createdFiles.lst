@@ -1,0 +1,9 @@
+com\demo\DemoApplication.class
+com\demo\repository\DepartmentRepository.class
+com\demo\entity\Employee.class
+com\demo\entity\Department.class
+com\demo\controller\DepartmentController.class
+com\demo\service\DepartmentService.class
+com\demo\service\EmployeeService.class
+com\demo\controller\EmployeeController.class
+com\demo\repository\EmployeeRepository.class
